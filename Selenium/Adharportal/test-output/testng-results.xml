@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-26T15:20:04 IST" name="Suite" finished-at="2025-07-26T15:20:31 IST" duration-ms="27029">
+    <groups>
+    </groups>
+    <test started-at="2025-07-26T15:20:04 IST" name="ChromeBrowser" finished-at="2025-07-26T15:20:18 IST" duration-ms="13638">
+      <class name="NaukriTest.NaukriTestClass1">
+        <test-method is-config="true" signature="BeforeTest(java.lang.String)[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:04 IST" name="BeforeTest" finished-at="2025-07-26T15:20:06 IST" duration-ms="1515" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeTest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:06 IST" name="beforeclass" finished-at="2025-07-26T15:20:08 IST" duration-ms="2136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:08 IST" name="beforemethod" finished-at="2025-07-26T15:20:09 IST" duration-ms="1286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test1()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:09 IST" name="test1" finished-at="2025-07-26T15:20:11 IST" duration-ms="2169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:11 IST" name="aftermethod" finished-at="2025-07-26T15:20:13 IST" duration-ms="1977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:13 IST" name="beforemethod" finished-at="2025-07-26T15:20:16 IST" duration-ms="2977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test2()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:16 IST" name="test2" finished-at="2025-07-26T15:20:17 IST" duration-ms="736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:17 IST" name="aftermethod" finished-at="2025-07-26T15:20:17 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:NaukriTest.NaukriTestClass1@23348b5d]" started-at="2025-07-26T15:20:17 IST" name="afterclass" finished-at="2025-07-26T15:20:18 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- NaukriTest.NaukriTestClass1 -->
+    </test> <!-- ChromeBrowser -->
+    <test started-at="2025-07-26T15:20:18 IST" name="EdgeBrowser" finished-at="2025-07-26T15:20:31 IST" duration-ms="13317">
+      <class name="NaukriTest.NaukriTestClass1">
+        <test-method is-config="true" signature="BeforeTest(java.lang.String)[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:18 IST" name="BeforeTest" finished-at="2025-07-26T15:20:19 IST" duration-ms="1383" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeTest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:19 IST" name="beforeclass" finished-at="2025-07-26T15:20:21 IST" duration-ms="2325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:22 IST" name="beforemethod" finished-at="2025-07-26T15:20:23 IST" duration-ms="1033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test1()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:23 IST" name="test1" finished-at="2025-07-26T15:20:25 IST" duration-ms="2934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:25 IST" name="aftermethod" finished-at="2025-07-26T15:20:27 IST" duration-ms="1993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemethod()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:27 IST" name="beforemethod" finished-at="2025-07-26T15:20:30 IST" duration-ms="2114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="test2()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:30 IST" name="test2" finished-at="2025-07-26T15:20:30 IST" duration-ms="730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:30 IST" name="aftermethod" finished-at="2025-07-26T15:20:31 IST" duration-ms="602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:NaukriTest.NaukriTestClass1@117e949d]" started-at="2025-07-26T15:20:31 IST" name="afterclass" finished-at="2025-07-26T15:20:31 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- NaukriTest.NaukriTestClass1 -->
+    </test> <!-- EdgeBrowser -->
+  </suite> <!-- Suite -->
+</testng-results>
